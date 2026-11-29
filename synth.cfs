@@ -1,0 +1,8 @@
+processor (type = "T800", memory = 4K) root;
+
+connect root.link to host;
+
+use "synth.lku" for root;
+
+place code in external;
+place data in internal;
