@@ -7,22 +7,3 @@
 
 # Generated headers
 inc/wavetables.h
-
-# Lua
-luac.out
-*.src.rock
-*.zip
-*.tar.gz
-*.o
-*.os
-*.ko
-*.obj
-*.elf
-*.gch
-*.pch
-*.lib
-*.a
-*.la
-*.lo
-*.def
-*.exp
