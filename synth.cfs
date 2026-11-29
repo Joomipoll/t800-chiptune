@@ -1,4 +1,4 @@
-processor (type = "T800", memory = 4K) root;
+processor (type = "T800", memory = 64K) root;
 
 connect root.link to host;
 
